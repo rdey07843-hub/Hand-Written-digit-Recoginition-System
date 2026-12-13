@@ -1,0 +1,18 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated outputs & local datasets
+form_output.csv
+*.h5
+*.keras
+
+# OS files
+.DS_Store
+Thumbs.db
